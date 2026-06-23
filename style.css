@@ -1,0 +1,10 @@
+.caja-padding{
+    background-color: lightpink;
+    padding: 6%;
+    border: 20px solid rgb(231, 158, 170);
+}
+.caja-marging{
+    background-color: pink;
+    margin: 200px;
+    border: 10px solid pink;
+}
